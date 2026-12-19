@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-docker-compose-doctor
+      name: "dsh-docker-compose-doctor"
